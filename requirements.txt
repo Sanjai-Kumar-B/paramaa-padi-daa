@@ -1,0 +1,23 @@
+# AI Distraction Detector — Dependencies
+# Install with: pip install -r requirements.txt
+
+# Computer Vision
+opencv-python>=4.8.0
+
+# Object Detection (YOLOv11)
+ultralytics>=8.3.0
+
+# Face Detection (Face Mesh)
+mediapipe>=0.10.0
+
+# Numerical Computing
+numpy>=1.24.0
+
+# Audio & Video Audio Sync
+pygame>=2.5.0
+ffpyplayer>=4.5.0
+
+# Deep Learning (YOLO backend — CPU version by default)
+# For GPU support, install PyTorch with CUDA manually:
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+torch>=2.0.0

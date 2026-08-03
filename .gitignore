@@ -1,0 +1,29 @@
+# Environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Ultralytics / YOLO weights
+*.pt
+yolo*.pt
+runs/
+
+# MediaPipe model cache
+*.task
+
+# Logs & Screenshots
+*.log
+stats/distraction_log.csv
+stats/screenshots/*
+!stats/screenshots/.gitkeep
+
+# OS generated files
+.DS_Store
+Thumbs.db
